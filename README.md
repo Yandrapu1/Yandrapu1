@@ -253,8 +253,9 @@ I'm currently deepening my knowledge in:
 
 ### Portfolio
 
-🌐 **https://YOUR-PORTFOLIO-DOMAIN**
-
+  <a href="https://yandrapu-pradeep.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
 ---
 
 <p align="center">
